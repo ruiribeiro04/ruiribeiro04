@@ -21,33 +21,30 @@ Passionate about **Linux systems**, **network security**, and building **product
 
 ---
 
-## 🎓 42 Porto — Common Core
+## 🚀 Featured Projects
 
-<p>
-  <img src="https://profile.intra.42.fr/assets/42_logo-7dfc9110a5319a308863b96bda33cea995046d1731cebb735e41b16255106c12.svg" alt="42 Logo" width="30px" align="left" />
-  &nbsp; Currently at <strong>Milestone 5 — C++ (CPP Modules)</strong>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://ruiribeiro04.github.io/sinewkit/"><img width="100%" src="assets/sinewkit.webp" alt="SinewKit — Native UI for Blood"></a><br><strong>SinewKit</strong> · <a href="https://ruiribeiro04.github.io/sinewkit/#motion">Motion lab</a> · <a href="https://github.com/ruiribeiro04/sinewkit">Code</a><br>Move native Android views without rebuilding the screen on every frame.</td>
+<td width="50%" valign="top"><a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine"><img width="100%" src="assets/minilibx.webp" alt="MiniLibX — Hybrid documentation search"></a><br><strong>MiniLibX Search</strong> · <a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine">Code</a><br>Find a graphics function by keyword or ask a question about the MiniLibX docs.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img width="100%" src="assets/kariomi.webp" alt="Kariomi — Private interview research project"><br><strong>Kariomi</strong> · Private project<br>Six agents research a company and turn their findings into an interview brief.</td>
+<td width="50%" valign="top"><a href="https://github.com/ruiribeiro04/Kariomi-Mini"><img width="100%" src="assets/kariomi-mini.webp" alt="Kariomi-Mini — Résumé and cover letter editor"></a><br><strong>Kariomi-Mini</strong> · <a href="https://github.com/ruiribeiro04/Kariomi-Mini">Code</a><br>Match a résumé to a job description and export a tailored application as a PDF.</td>
+</tr>
+</table>
 
+<details>
+<summary><strong>SinewKit — Native mobile UI in Blood</strong></summary>
 <br/>
 
-| Milestone | Project | Status |
-|:---------:|---------|:------:|
-| 5 | CPP Modules (42-cpp) | 🚧 |
-| 4 | Cub3d | ✅ |
-| 3 | [Minishell](https://github.com/ruiribeiro04/42-minishell) | ✅ |
-| 3 | [Philosophers](https://github.com/ruiribeiro04/42_philosophers) | ✅ |
-| 3 | Exam Rank 03 | ✅ |
-| 2 | [So Long](https://github.com/ruiribeiro04/42_so_long) | ✅ |
-| 2 | [Push_swap](https://github.com/ruiribeiro04/42_push_swap) | ✅ |
-| 2 | Exam Rank 02 | ✅ |
-| 1 | Born2beRoot | ✅ |
-| 1 | [Get Next Line](https://github.com/ruiribeiro04/42_get_next_line) | ✅ |
-| 1 | [ft_printf](https://github.com/ruiribeiro04/42_ft_printf) | ✅ |
-| 0 | Libft | ✅ |
+I maintain an Android-first extension of <a href="https://github.com/tuancookiez-hub/bone-native">Bone Native</a>. My work focuses on per-frame transforms, native input, private documents and HTTP streaming.
 
----
+- [Try the interactive tilt demo](https://ruiribeiro04.github.io/sinewkit/#motion) with pointer or keyboard controls.
+- [Explore the Android host and frame protocol](https://github.com/ruiribeiro04/sinewkit/blob/main/docs/architecture.md).
+- [Read the regression tests](https://github.com/ruiribeiro04/sinewkit/blob/main/bone/pose_tests.blood) that check whether a fast frame agrees with the next full draw.
 
-## 🚀 Featured Projects
+</details>
 
 <details>
 <summary><strong>🔍 MiniLibX Qdrant Search Engine</strong> — AI-powered hybrid search engine for MiniLibX docs &nbsp;·&nbsp; <a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine">GitHub</a></summary>
@@ -82,6 +79,32 @@ Passionate about **Linux systems**, **network security**, and building **product
 - **PDF export** — polished resumes and cover letters ready to send
 
 </details>
+
+---
+
+## 🎓 42 Porto — Common Core
+
+<p>
+  <img src="https://profile.intra.42.fr/assets/42_logo-7dfc9110a5319a308863b96bda33cea995046d1731cebb735e41b16255106c12.svg" alt="42 Logo" width="30px" align="left" />
+  &nbsp; Currently at <strong>Milestone 5 — C++ (CPP Modules)</strong>
+</p>
+
+<br/>
+
+| Milestone | Project | Status |
+|:---------:|---------|:------:|
+| 5 | CPP Modules (42-cpp) | 🚧 |
+| 4 | Cub3d | ✅ |
+| 3 | [Minishell](https://github.com/ruiribeiro04/42-minishell) | ✅ |
+| 3 | [Philosophers](https://github.com/ruiribeiro04/42_philosophers) | ✅ |
+| 3 | Exam Rank 03 | ✅ |
+| 2 | [So Long](https://github.com/ruiribeiro04/42_so_long) | ✅ |
+| 2 | [Push_swap](https://github.com/ruiribeiro04/42_push_swap) | ✅ |
+| 2 | Exam Rank 02 | ✅ |
+| 1 | Born2beRoot | ✅ |
+| 1 | [Get Next Line](https://github.com/ruiribeiro04/42_get_next_line) | ✅ |
+| 1 | [ft_printf](https://github.com/ruiribeiro04/42_ft_printf) | ✅ |
+| 0 | Libft | ✅ |
 
 ---
 
