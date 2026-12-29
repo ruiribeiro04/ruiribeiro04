@@ -29,7 +29,7 @@ Passionate about **Linux systems**, **network security**, and building **product
 <td width="50%" valign="top"><a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine"><img width="100%" src="assets/minilibx.webp" alt="MiniLibX — Hybrid documentation search"></a><br><strong>MiniLibX Search</strong> · <a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine">Code</a><br>Find a graphics function by keyword or ask a question about the MiniLibX docs.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img width="100%" src="assets/kariomi-research.webp" alt="Kariomi — Private interview research project"><br><strong>Kariomi</strong> · Private project<br>Six agents research a company and turn their findings into an interview brief.</td>
+<td width="50%" valign="top"><img width="100%" src="assets/kariomi-brief.webp" alt="Kariomi — Private interview research project"><br><strong>Kariomi</strong> · Private project<br>Six agents research a company and turn their findings into an interview brief.</td>
 <td width="50%" valign="top"><a href="https://github.com/ruiribeiro04/Kariomi-Mini"><img width="100%" src="assets/kariomi-mini.webp" alt="Kariomi-Mini — Résumé and cover letter editor"></a><br><strong>Kariomi-Mini</strong> · <a href="https://github.com/ruiribeiro04/Kariomi-Mini">Code</a><br>Match a résumé to a job description and export a tailored application as a PDF.</td>
 </tr>
 </table>
