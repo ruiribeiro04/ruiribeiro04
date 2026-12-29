@@ -25,7 +25,7 @@ Passionate about **Linux systems**, **network security**, and building **product
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://ruiribeiro04.github.io/sinewkit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sinewkit-thread.webp"><img width="100%" src="assets/sinewkit-thread.gif" alt="SinewKit — Native UI for Blood"></picture></a><br><strong>SinewKit</strong> · <a href="https://ruiribeiro04.github.io/sinewkit/#motion">Motion lab</a> · <a href="https://github.com/ruiribeiro04/sinewkit">Code</a><br>Move native Android views without rebuilding the screen on every frame.</td>
+<td width="50%" valign="top"><a href="https://ruiribeiro04.github.io/sinewkit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/etch.webp"><img width="100%" src="assets/etch.gif" alt="SinewKit — Native UI for Blood"></picture></a><br><strong>SinewKit</strong> · <a href="https://ruiribeiro04.github.io/sinewkit/components.html#motion">Motion lab</a> · <a href="https://github.com/ruiribeiro04/sinewkit">Code</a><br>Move native Android views without rebuilding the screen on every frame.</td>
 <td width="50%" valign="top"><a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine"><img width="100%" src="assets/minilibx.webp" alt="MiniLibX — Hybrid documentation search"></a><br><strong>MiniLibX Search</strong> · <a href="https://github.com/ruiribeiro04/minilibx-qdrant-search-engine">Code</a><br>Find a graphics function by keyword or ask a question about the MiniLibX docs.</td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@ Passionate about **Linux systems**, **network security**, and building **product
 
 I maintain an Android-first extension of <a href="https://github.com/tuancookiez-hub/bone-native">Bone Native</a>. My work focuses on per-frame transforms, native input, private documents and HTTP streaming.
 
-- [Try the interactive tilt demo](https://ruiribeiro04.github.io/sinewkit/#motion) with pointer or keyboard controls.
+- [Try the interactive tilt demo](https://ruiribeiro04.github.io/sinewkit/components.html#motion) with pointer or keyboard controls.
 - [Explore the Android host and frame protocol](https://github.com/ruiribeiro04/sinewkit/blob/main/docs/architecture.md).
 - [Read the regression tests](https://github.com/ruiribeiro04/sinewkit/blob/main/bone/pose_tests.blood) that check whether a fast frame agrees with the next full draw.
 
